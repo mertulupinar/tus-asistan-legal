@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TUS Asistan | Gizlilik Politikası ve KVKK Aydınlatma Metni</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f8f6;
+      --card: #ffffff;
+      --text: #162420;
+      --muted: #51635c;
+      --accent: #0f766e;
+      --border: #d9e5e0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1715;
+        --card: #182320;
+        --text: #f3f7f5;
+        --muted: #b2c2bc;
+        --accent: #34d399;
+        --border: #2a3a35;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    h1 { line-height: 1.25; margin: 14px 0 6px; font-size: 1.9rem; }
+    h2 { line-height: 1.3; margin-top: 2rem; font-size: 1.25rem; }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); }
+    .box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 18px 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="index.html">← Yasal bilgilendirme</a>
+    <h1>TUS Asistan — Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+    <p><strong>Son güncelleme:</strong> 16 Aralık 2026 &nbsp;|&nbsp; <strong>Uygulama:</strong> TUS Asistan (<code>com.tusasistan.app</code>)</p>
+
+    <div class="box">
+      <strong>Özet:</strong> TUS Asistan, kullanıcı hesabı oluşturma veya oturum açma gerektirmez. Kişisel kimlik, iletişim, konum, mikrofon, kamera, rehber ya da sağlık/hasta verisi toplamaz; reklam SDK'sı veya üçüncü taraf davranışsal izleme aracı içermez.
+    </div>
+
+    <h2>1. Veri Sorumlusu ve İletişim</h2>
+    <p>
+      TUS Asistan uygulamasının geliştiricisi ve veri sorumlusu <strong>Mert Ulupınar</strong>'dır. Gizlilik, KVKK başvuruları ve destek talepleri için:
+      <a href="mailto:mertulu.pinar@hotmail.com">mertulu.pinar@hotmail.com</a>.
+    </p>
+
+    <h2>2. Uygulamanın Niteliği ve Bağımsızlık Beyanı</h2>
+    <p>
+      TUS Asistan, Tıpta Uzmanlık Sınavı'na (TUS) hazırlanan adaylar için geliştirilmiş bağımsız bir eğitim ve deneme sınavı hazırlık uygulamasıdır. Tıbbi tanı, tedavi, reçete veya klinik karar desteği sunmaz; herhangi bir hasta/sağlık verisi işlemez. Uygulamanın ÖSYM, T.C. Sağlık Bakanlığı veya başka herhangi bir devlet kurumuyla resmi bağlantısı yoktur.
+    </p>
+
+    <h2>3. Toplanmayan Veriler</h2>
+    <ul>
+      <li>Ad, soyad, e-posta adresi, telefon numarası veya kullanıcı profili bilgisi istenmez ve saklanmaz.</li>
+      <li>Hassas cihaz izinleri (konum, kamera, mikrofon, kişiler, dosya tarama) talep edilmez.</li>
+      <li>Kişisel sağlık veya tıbbi kayıt verisi toplanmaz.</li>
+      <li>Üçüncü taraf reklam ağları veya analitik/izleme SDK'ları kullanılmaz.</li>
+    </ul>
+
+    <h2>4. Cihazda Yerel Olarak Saklanan Veriler</h2>
+    <p>
+      Uygulama içi deneyimi korumak amacıyla yalnızca cihazınızın yerel depolama alanında (Android DataStore / SharedPreferences) aşağıdaki veriler tutulur ve geliştirici sunucularına yüklenmez:
+    </p>
+    <ul>
+      <li>Tema tercihi (Açık / Koyu / Sistem), bildirim hatırlatma ayarı ve seçili hedef sınav tarihi.</li>
+      <li>Konu özeti okuma ilerlemesi, yazı boyutu tercihi ve yerel sınav / soru çözüm istatistikleri.</li>
+    </ul>
+    <p>
+      Bildirim izni (<code>POST_NOTIFICATIONS</code>) yalnızca isteğe bağlı yerel sınav geri sayım/çalışma hatırlatmaları için Android işletim sistemi üzerinden istenir ve dilediğiniz zaman cihaz ayarlarından kapatılabilir.
+    </p>
+
+    <h2>5. Sunucu İletişimi ve Satın Alma Doğrulaması</h2>
+    <ul>
+      <li><strong>Eğitim İçerikleri (Supabase):</strong> Ders, konu, özet ve soru havuzları yalnızca salt okunur olarak HTTPS üzerinden indirilir; bu isteklerde kullanıcı hesabı veya kişisel kimlik iletilmez.</li>
+      <li><strong>Medya ve Ses Dağıtımı (Cloudflare Workers / R2):</strong> Konu özetlerindeki eğitim görselleri ve sesli dinleme dosyaları HTTPS üzerinden sunulur. Ses dosyaları uygulama içeriğidir; kullanıcıdan ses kaydı alınmaz.</li>
+      <li><strong>Google Play Faturalandırma (Google Play Billing):</strong> Pro abonelikler (Aylık Pro, 6 Aylık Pro, Yıllık Pro) ve Ömür Boyu Pro tek seferlik satın alımı tamamen Google Play altyapısı üzerinden gerçekleştirilir. Kredi kartı veya ödeme bilgileriniz TUS Asistan geliştiricisi tarafından görülmez ve saklanmaz. Pro sesli dinleme erişimini doğrulamak için yalnızca Google Play tarafından verilen satın alma belirteci (<code>purchaseToken</code>) ve ürün kimliği (<code>productId</code>) HTTPS üzerinden doğrulama fonksiyonuna iletilir ve kişisel bir kullanıcı hesabıyla ilişkilendirilmez.</li>
+    </ul>
+
+    <h2>6. Veri Paylaşımı ve Yurt Dışı Altyapı</h2>
+    <p>
+      Kullanıcı verileri satılmaz, kiralanmaz veya reklam amacıyla paylaşılmaz. Salt okunur içerik barındırma ve ses erişim doğrulaması için kullanılan altyapı sağlayıcıları (Supabase, Cloudflare ve Google Play) ile yalnızca teknik olarak gerekli ağ/işlem istekleri (HTTPS) gerçekleştirilir.
+    </p>
+
+    <h2>7. Verilerin Saklanması ve Silinmesi</h2>
+    <p>
+      Uygulamada sunucu taraflı bir kullanıcı hesabı bulunmadığından, tüm çalışma istatistikleriniz ve tercihleriniz yalnızca cihazınızda saklanır. Android cihaz ayarlarından uygulama verilerini temizlediğinizde veya uygulamayı kaldırdığınızda cihazdaki tüm veriler kalıcı olarak silinir. Ayrıntılı adımlar için <a href="data-deletion.html">Veri Silme ve Abonelik Yönetimi</a> sayfasını inceleyebilirsiniz.
+    </p>
+
+    <h2>8. Yaş Grubu</h2>
+    <p>
+      TUS Asistan, Tıpta Uzmanlık Sınavı'na hazırlanan yetişkin adaylara ve üniversite/tıp fakültesi öğrencilerine (13 yaş ve üzeri) yönelik bir eğitim uygulamasıdır; çocuklara yönelik hedefli veri toplama yapmaz.
+    </p>
+
+    <h2>9. KVKK Kapsamındaki Haklarınız</h2>
+    <p>
+      6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 11. maddesi kapsamındaki bilgi alma, erişim, düzeltme, silme ve itiraz haklarınıza ilişkin her türlü talebinizi <a href="mailto:mertulu.pinar@hotmail.com">mertulu.pinar@hotmail.com</a> adresine iletebilirsiniz.
+    </p>
+
+    <h2>10. Politika Güncellemeleri</h2>
+    <p>
+      Bu gizlilik politikası gerektiğinde güncellenebilir ve güncel sürüm her zaman bu sayfada yayımlanır.
+    </p>
+  </main>
+</body>
+</html>
